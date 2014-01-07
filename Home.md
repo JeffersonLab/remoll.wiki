@@ -24,7 +24,7 @@ build in, say build
 
 `make`
 
-A field map is required (location below)
+A field map is required (location [ below](https://github.com/JeffersonLab/remoll/wiki#field-maps) )
 
 An example macro will be found in 
 
