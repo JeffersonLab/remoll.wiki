@@ -2,35 +2,40 @@
 
 Packages to build this:
 
->=Geant4.9.6
-cmake > 2.6
-root
-python
-git (optional)
-boost (optional)
+
+
+* >=Geant4.9.6
+* cmake > 2.6
+* root
+* python
+* git (optional)
+* boost (optional)
 
 ##Build Instructions
 
 To build, create the directory you would like to 
 build in, say build
 
-mkdir build
-cd build
-cmake <path to remoll>
-make
+`mkdir build`
+
+`cd build`
+
+`cmake <path to remoll>`
+
+`make`
 
 A field map is required (location below)
 
 An example macro will be found in 
 
-macros/
+`macros/`
 
 You need to load libremollroot.so if you want to access 
 the classes written out to the ROOT files.  Building
 remoll will create a rootlogon.C which will do this
 automatically.
 
-=Field Maps=
+##Field Maps
 Field maps can be found here:
 
 http://hallaweb.jlab.org/12GeV/Moller/downloads/remoll/
@@ -41,14 +46,14 @@ Visualization macros are found in vis/
 
 To run, execute
 
-./remoll 
+`./remoll `
 
 which should bring up a graphical command interface
 
 To see the geometry you have to say:
 
-/run/initialize
+`/run/initialize`
 
 then 
 
-/control/execute vis/Qt.mac
+`/control/execute vis/Qt.mac`
