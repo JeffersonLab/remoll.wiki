@@ -57,3 +57,5 @@ To see the geometry you have to say:
 then 
 
 `/control/execute vis/Qt.mac`
+
+##[Output Variables](https://github.com/JeffersonLab/remoll/wiki/Output-Description)
