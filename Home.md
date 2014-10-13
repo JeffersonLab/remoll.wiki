@@ -4,7 +4,7 @@ Packages to build this:
 
 
 
-* >=Geant4.9.6
+* >=Geant4.9.6 (not yet working with v >4.10)
 * cmake > 2.6
 * root
 * python
