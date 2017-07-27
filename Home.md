@@ -1,63 +1,41 @@
+# For Users
+
+## Compilation
+
+Before you can run the simulation, you must compile it. Details about that procedure are available on a dedicated [compilation](https://github.com/JeffersonLab/remoll/wiki/Compilation) page.
+
+## Running
+
+Some information for the simulation is not included in this repository and must be downloaded separately. In particular you will need field maps, which can be found on the [MOLLER downloads](http://hallaweb.jlab.org/12GeV/Moller/downloads/remoll/) page. Typically we place these field maps in a directory called `map_directory`. The following commands will run the necessary commands (from the top level of the source directory):
+```
+mkdir map_directory
+wget --directory-prefix=map_directory http://hallaweb.jlab.org/12GeV/Moller/downloads/remoll/blockyHybrid_rm_3.0.txt
+wget --directory-prefix=map_directory http://hallaweb.jlab.org/12GeV/Moller/downloads/remoll/blockyUpstream_rm_1.1.txt
+```
+
+Finally, to run the simulation just execute the command `remoll` which will be located in your build directory:
+```
+build/remoll
+```
+This will bring up a graphical command interface. You can type geant4 commands in the bottom command line.
+
+The simulation does not automatically load the geometry. This allows you to change the geometry before initialization. If you just want to use the default geometry, enter the command
+```
+/run/initialize
+```
+
+You can find many example macros in the `macros` directory.
+
+## Analysis
+
+The simulation produces ROOT files with variables. You can find the definition of the output variables on the [output description](https://github.com/JeffersonLab/remoll/wiki/Output-Description) page.
+
+You will need to load libremollroot.so in ROOT if you want to access the classes written out to the ROOT files.  Building remoll will create a rootlogon.C which will do this automatically.
+
+# For Developers
+
+If you want to do more than just running the simulation (for example changing geometry, adding event generators or output variables, etc), you will need to know a bit more about the development environment. See below for some additional reading.
+
 ## Semantic Versioning and Branching Model
 
-[Semantic Versioning and Branching Model](https://github.com/JeffersonLab/remoll/wiki/Semantic-Versioning-and-Branching-Model)
-
-## Requirements
-
-Packages to build this:
-
-* Geant4 (also working with v >4.10)
-* cmake > 2.8
-* root
-* python
-* git (optional)
-* boost (optional)
-
-## Build Instructions
-
-To build, create the directory you would like to 
-build in, say build
-
-`mkdir build`
-
-`cd build`
-
-`cmake <path to remoll>`
-
-`make`
-
-A field map is required (location [ below](https://github.com/JeffersonLab/remoll/wiki#field-maps) )
-
-An example macro will be found in 
-
-`macros/`
-
-You need to load libremollroot.so if you want to access 
-the classes written out to the ROOT files.  Building
-remoll will create a rootlogon.C which will do this
-automatically.
-
-##Field Maps
-Field maps can be found here:
-
-http://hallaweb.jlab.org/12GeV/Moller/downloads/remoll/
-
-##Visualization
-
-Visualization macros are found in vis/
-
-To run, execute
-
-`./remoll `
-
-which should bring up a graphical command interface
-
-To see the geometry you have to say:
-
-`/run/initialize`
-
-then 
-
-`/control/execute vis/Qt.mac`
-
-##[Output Variables](https://github.com/JeffersonLab/remoll/wiki/Output-Description)
+To facilitate collaboration we use [semantic versioning and a specific branching model](https://github.com/JeffersonLab/remoll/wiki/Semantic-Versioning-and-Branching-Model).
