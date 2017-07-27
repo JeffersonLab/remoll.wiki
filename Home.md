@@ -39,3 +39,7 @@ If you want to do more than just running the simulation (for example changing ge
 ## Semantic Versioning and Branching Model
 
 To facilitate collaboration we use [semantic versioning and a specific branching model](https://github.com/JeffersonLab/remoll/wiki/Semantic-Versioning-and-Branching-Model).
+
+## Online Doxygen Documentation
+
+Periodically the [doxygen documentation](http://jeffersonlab.github.io/remoll) is regenerated. Do not rely on it for an up-to-date view of the code, though.
