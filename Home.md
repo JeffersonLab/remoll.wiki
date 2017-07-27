@@ -6,14 +6,14 @@
 
 Packages to build this:
 
-* >=Geant4.9.6 (also working with v >4.10)
+* Geant4 (also working with v >4.10)
 * cmake > 2.8
 * root
 * python
 * git (optional)
 * boost (optional)
 
-##Build Instructions
+## Build Instructions
 
 To build, create the directory you would like to 
 build in, say build
