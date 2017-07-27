@@ -1,11 +1,13 @@
-##Requirements
+## Semantic Versioning and Branching Model
+
+[Semantic Versioning and Branching Model](https://github.com/JeffersonLab/remoll/wiki/Semantic-Versioning-and-Branching-Model)
+
+## Requirements
 
 Packages to build this:
 
-
-
-* >=Geant4.9.6 (not yet working with v >4.10)
-* cmake > 2.6
+* >=Geant4.9.6 (also working with v >4.10)
+* cmake > 2.8
 * root
 * python
 * git (optional)
