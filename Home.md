@@ -40,6 +40,18 @@ If you want to do more than just running the simulation (for example changing ge
 
 To facilitate collaboration we use [semantic versioning and a specific branching model](https://github.com/JeffersonLab/remoll/wiki/Semantic-Versioning-and-Branching-Model).
 
+## Developing new features in dedicated branches
+
+If you would like to develop a new feature, first create a new branch from the `develop` branch.
+
+For your branch to be merged back into the `develop` branch, you will need to rebase it to the HEAD of the `develop` branch. You can do this by running the following command inside your branch:
+```
+git rebase develop
+```
+It may be that you are asked to resolve conflicts, but they will be in your branch and you are best suited to do so.
+
+Once you have rebased your branch to the HEAD of `develop`, you can generate a pull request to get your feature branch merged into `develop`.
+
 ## Online Doxygen Documentation
 
 Periodically the [doxygen documentation](http://jeffersonlab.github.io/remoll) is regenerated. Do not rely on it for an up-to-date view of the code, though.
